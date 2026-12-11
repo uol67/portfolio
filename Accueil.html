@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Accueil | Lou De Almeida</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .cv-panel { margin-bottom: 48px; border: 2px solid var(--ink); background: var(--paper); box-shadow: 6px 6px 0 var(--ink); }
+    .cv-panel summary { padding: 16px 20px; font-size: 1.15rem; font-weight: 850; cursor: pointer; }
+    .cv-panel[open] summary { border-bottom: 2px solid var(--ink); }
+    .cv-body { display: grid; justify-items: center; gap: 20px; padding: clamp(14px, 4vw, 36px); }
+    .cv-body img { display: block; width: min(100%, 760px); height: auto; border: 1px solid var(--ink); background: white; }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <header><div class="wrap mast"><a class="brand" href="Accueil.html">◈ LOU DE ALMEIDA</a><span>PORTFOLIO SISR</span></div></header>
+  <div class="wrap">
+    <nav aria-label="Navigation principale">
+      <a href="Accueil.html" aria-current="page">Accueil</a>
+      <a href="Portfolio.html">Profil</a>
+      <a href="Projets.html">Projets</a>
+      <a href="Stages.html">Stages</a>
+      <a href="Veille.html">Veille</a>
+      <a href="Contact.html">Contact</a>
+    </nav>
+    <main id="contenu">
+      <section>
+        <p class="role">BTS SIO · OPTION SISR</p>
+        <h1>LOU<br>DE ALMEIDA<span>.</span></h1>
+        <p class="intro">Étudiant en informatique au lycée Bahuet à Brive-la-Gaillarde. Je m’intéresse à l’administration des systèmes, aux réseaux et à la virtualisation.</p>
+        <div class="actions">
+          <a class="button" href="Projets.html">Voir mes projets ↗</a>
+          <a class="secondary" href="#cv">Voir mon CV ↓</a>
+          <a class="secondary" href="Contact.html">Me contacter ↗</a>
+        </div>
+      </section>
+      <figure class="visual" aria-hidden="true">
+        <div class="tv">
+          <div class="screen"><span class="signal">● CH 01 · ON AIR</span><b>BTS<br>SISR</b><span class="signal">BRIVE-LA-GAILLARDE</span></div>
+          <div class="controls"><span>◈ ÉDITION TV</span><i></i></div>
+        </div>
+        <figcaption class="caption">Présentation / Lou De Almeida</figcaption>
+      </figure>
+    </main>
+    <details class="cv-panel" id="cv" open>
+      <summary>Curriculum vitæ</summary>
+      <div class="cv-body">
+  <article>
+    <h2>Lou De Almeida</h2>
+    <p>Étudiant en BTS SIO, option SISR</p>
+    <h3>Formation</h3>
+    <p>BTS Services informatiques aux organisations · Lycée Bahuet, Brive-la-Gaillarde</p>
+    <h3>Compétences travaillées</h3>
+    <ul><li>Installation et configuration d’environnements informatiques</li><li>Adressage IP et bases de la configuration réseau</li><li>Virtualisation avec VirtualBox</li></ul>
+    <h3>Projet</h3>
+    <p>Création d’un portfolio multipage en HTML et CSS.</p>
+    <a class="button" href="Contact.html">Me contacter sur LinkedIn ↗</a>
+  </article>
+</div>
+    </details>
+  </div>
+  <footer><div class="wrap">Lou De Almeida · Lycée Bahuet</div></footer>
+</body>
+</html>
