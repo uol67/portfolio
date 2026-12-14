@@ -5,6 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Projets | Lou De Almeida</title>
   <link rel="stylesheet" href="style.css">
+<style>
+  .project-gallery{margin:0 0 42px}
+  .project-gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:18px}
+  .project-gallery figure{margin:0;padding:12px;background:var(--paper);border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink)}
+  .project-gallery a,.project-gallery img{display:block}
+  .project-gallery img{width:100%;height:auto;border:1px solid var(--ink)}
+  .project-gallery figcaption{padding-top:8px;font-weight:750}
+</style>
 </head>
 <body>
   <a class="skip" href="#contenu">Aller au contenu</a>
@@ -19,7 +27,20 @@
       <a href="Contact.html">Contact</a>
     </nav>
     <main id="contenu">
-      <section><h1>Projets<span>.</span></h1><div class="cards"><article><p class="role">WEB</p><h2>Portfolio personnel</h2><p>Site multipage en HTML et CSS pour présenter mon parcours et mes travaux de BTS, avec une interface inspirée de la télévision analogique.</p><a href="Accueil.html">Voir l’accueil ↗</a></article></div></section>
+      <section>
+  <h1>Projets<span>.</span></h1>
+  <div class="cards">
+    <article>
+      <h2>TechSolution</h2>
+      <p>En équipe, nous avons créé un site web pour une entreprise informatique fictive. Le site présente ses prestations et ses tarifs, et comprend une page de connexion à l’espace salariés.</p>
+    </article>
+    <article>
+      <h2>Portfolio personnel</h2>
+      <p>Site multipage en HTML et CSS pour présenter mon parcours et mes travaux de BTS, avec une interface inspirée de la télévision analogique.</p>
+      <a href="Accueil.html">Voir l’accueil ↗</a>
+    </article>
+  </div>
+</section>
       <figure class="visual" aria-hidden="true">
         <div class="tv">
           <div class="screen"><span class="signal">● CH 03 · ON AIR</span><b>PROJETS</b><span class="signal">BRIVE-LA-GAILLARDE</span></div>
@@ -27,6 +48,19 @@
         </div>
         <figcaption class="caption">Travaux / Lou De Almeida</figcaption>
       </figure>
+    <section class="project-gallery" aria-labelledby="techsolution-captures">
+  <h2 id="techsolution-captures">Captures de TechSolution</h2>
+  <div class="project-gallery-grid">
+    <figure>
+      <a href="techsolution-connexion.png"><img src="techsolution-connexion.png" alt="Page de connexion TechSolution avec les champs identifiant et mot de passe" loading="lazy"></a>
+      <figcaption>Connexion à l’espace salariés</figcaption>
+    </figure>
+    <figure>
+      <a href="techsolution-services.png"><img src="techsolution-services.png" alt="Page Nos services avec la liste des prestations et le tableau des tarifs" loading="lazy"></a>
+      <figcaption>Page « Nos services » et grille tarifaire</figcaption>
+    </figure>
+  </div>
+</section>
     </main>
   </div>
   <footer><div class="wrap">Lou De Almeida · Lycée Bahuet</div></footer>
